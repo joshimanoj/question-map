@@ -1,0 +1,4 @@
+interface:
+  display_name: "Show Question Map"
+  short_description: "Open the latest live question map"
+  default_prompt: "Use $question-map:show to display this task map."

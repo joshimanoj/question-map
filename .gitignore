@@ -1,0 +1,6 @@
+.Codex/settings.local.json
+.Codex/hooks/
+completed/
+__pycache__/
+*.py[cod]
+.DS_Store

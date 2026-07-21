@@ -1,0 +1,21 @@
+{
+  "name": "question-map",
+  "interface": {
+    "displayName": "Question Map"
+  },
+  "plugins": [
+    {
+      "name": "question-map",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/joshimanoj/question-map.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

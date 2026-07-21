@@ -1,0 +1,4 @@
+interface:
+  display_name: "Start Question Map"
+  short_description: "Start continuous live question tracking"
+  default_prompt: "Use $question-map:start to track questions in this task."

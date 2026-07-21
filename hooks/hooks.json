@@ -1,0 +1,17 @@
+{
+  "description": "Maintain question maps only for tasks explicitly enabled with $question-map:start.",
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 ${PLUGIN_ROOT}/scripts/thread_question_map_hook.py stop",
+            "timeout": 10,
+            "statusMessage": "Capturing questions for the live map…"
+          }
+        ]
+      }
+    ]
+  }
+}

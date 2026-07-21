@@ -1,0 +1,25 @@
+{
+  "name": "question-map",
+  "version": "0.1.0",
+  "description": "Opt-in semantic question maps for Codex conversations.",
+  "author": {
+    "name": "Manoj Joshi"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Question Map",
+    "shortDescription": "Map question relationships in selected conversations.",
+    "longDescription": "Start opt-in continuous tracking for one task, show or stop it explicitly, or generate a complete question map once without background tracking.",
+    "developerName": "Manoj Joshi",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "$question-map:start",
+      "$question-map:show",
+      "$question-map:map"
+    ]
+  }
+}

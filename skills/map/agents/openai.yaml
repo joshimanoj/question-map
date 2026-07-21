@@ -1,0 +1,4 @@
+interface:
+  display_name: "Map Questions Once"
+  short_description: "Capture and map this task once"
+  default_prompt: "Use $question-map:map to map this task once."

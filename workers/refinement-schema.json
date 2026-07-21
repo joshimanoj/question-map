@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["question_updates", "relationships"],
+  "properties": {
+    "question_updates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "label", "primary_parent_id", "status", "answer_summary", "remaining_gap", "aliases"],
+        "properties": {
+          "id": {"type": "string"},
+          "label": {"type": "string"},
+          "primary_parent_id": {"type": ["string", "null"]},
+          "status": {"enum": ["answered", "partial", "open"]},
+          "answer_summary": {"type": "string"},
+          "remaining_gap": {"type": "string"},
+          "aliases": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    },
+    "relationships": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["from_id", "to_id", "type", "evidence", "source_turn_id"],
+        "properties": {
+          "from_id": {"type": "string"},
+          "to_id": {"type": "string"},
+          "type": {"enum": ["breaks_down", "clarifies", "depends_on", "challenges", "corrects", "returns_to"]},
+          "evidence": {"type": "string"},
+          "source_turn_id": {"type": "string"}
+        }
+      }
+    }
+  }
+}

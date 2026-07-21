@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stop Question Map"
+  short_description: "Stop live question-map updates safely"
+  default_prompt: "Use $question-map:stop to stop tracking this task."
